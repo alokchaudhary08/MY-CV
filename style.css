@@ -1,0 +1,94 @@
+header{
+    color: #daa520;
+    padding: 20px;
+    text-align: center;
+    
+    
+}
+.photo{
+    text-align: center;
+}
+
+
+#objective{
+    color:#f56600;
+    text-align: center;
+     border-radius: 0%;
+  box-shadow: 0 4px 8px rgba(255, 255, 255, 0.2);
+  transition: transform 0.3s ease;
+}
+#para{
+    color: #c8d4c6ba;
+}
+#edu{
+    color: #f56600;
+    text-align: center;
+     border-radius: 0%;
+  box-shadow: 0 4px 8px rgba(255, 255, 255, 0.2);
+  transition: transform 0.3s ease;
+    
+}
+#p{
+    color: aliceblue; 
+}
+.section{
+    text-align: center;
+}
+#Skills{
+    text-align: center;
+    color: #f56600;
+     border-radius: 0%;
+  box-shadow: 0 4px 8px rgba(255, 255, 255, 0.2);
+  transition: transform 0.3s ease;
+    
+}
+#lang{
+    text-align: center;
+    color: aliceblue;
+}
+#personalinfo{
+    text-align: center;
+     border-radius: 0%;
+  box-shadow: 0 4px 8px rgba(255, 255, 255, 0.2);
+  transition: transform 0.3s ease;
+    
+}
+#persona{
+    color: aliceblue;
+    
+}
+#certifications{
+    text-align: center;
+     border-radius: 0%;
+  box-shadow: 0 4px 8px rgba(255, 255, 255, 0.2);
+  transition: transform 0.3s ease;
+    
+}
+#certi{
+    color: aliceblue;
+
+}
+:root {
+  --bg-color: #16161a;
+  --text-color: #f0ffff;
+  --accent-color: #f56600;
+}
+
+img {
+  border-radius: 50%;
+  box-shadow: 0 4px 8px rgba(255, 255, 255, 0.2);
+  transition: transform 0.3s ease;
+}
+img:hover {
+  transform: scale(1.05);
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-image: url('image.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+}
+
